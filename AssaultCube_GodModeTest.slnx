@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DLLTest/DLLTest.vcxproj" Id="fd86ff47-e902-4d54-a5cf-15dd28cec960" />
+  <Project Path="InjectTest/InjectTest.vcxproj" Id="23c82898-a671-49a3-ba28-79cc42d41590" />
+</Solution>

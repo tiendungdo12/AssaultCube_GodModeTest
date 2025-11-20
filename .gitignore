@@ -1,0 +1,8 @@
+Release
+DLLTest\DLLTest.vcxproj
+DLLTest\DLLTest.vcxproj.*
+InjectTest\InjectTest.vcxproj
+InjectTest\InjectTest.vcxproj.*
+.vs
+Build
+
